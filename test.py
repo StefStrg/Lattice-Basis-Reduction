@@ -1,3 +1,5 @@
+#Test file on how to call LLL from python.
+
 import numpy as np
 import LLL_wrapper
 B = np.array([[-5,3,4],
